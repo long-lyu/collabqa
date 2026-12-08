@@ -1,45 +1,45 @@
-# Publishing to GitHub / 发布到 GitHub
+# GitHub Repository / GitHub 仓库
 
-This repo is ready to publish. GitHub publishing needs a username and a
-Personal Access Token (PAT) because this machine has no `gh` CLI, SSH key, or
-stored credentials.
+**Published**: https://github.com/long-lyu/collabqa (public, MIT, branch `main`)
 
-## One-time prep on this machine / 一次性准备
+已发布到公开仓库，朋友可直接克隆或下载 zip 使用。
 
-1. Create a PAT at GitHub → Settings → Developer settings → Personal access
-   tokens → Tokens (classic). Scope needed: `repo` (public repo is fine).
-2. Tell the assistant your **GitHub username** and the **PAT**. It will not be
-   written to any file in this repo; it is used only for the push.
+## For friends / 给朋友的使用方式
 
-## What the assistant will do / 助手会做什么
+**Option A — download zip / 下载压缩包（最简单）**
 
-```bash
-cd collabqa-opensource
-git init
-git add .
-git commit -m "CollabQA v1.2.0: skill + agent team + agent config"
-git branch -M main
-git remote add origin https://<USERNAME>:<PAT>@github.com/<USERNAME>/collabqa.git
-git push -u origin main
-```
+1. Open https://github.com/long-lyu/collabqa
+2. Click the green **Code** button → **Download ZIP**
+3. Unzip → read `README.md` and `docs/QUICKSTART.md`
 
-After the push, replace the URL with the clean form and remove the PAT from the
-remote config:
+**Option B — clone / 克隆**
 
 ```bash
-git remote set-url origin https://github.com/<USERNAME>/collabqa.git
+git clone https://github.com/long-lyu/collabqa.git
+cd collabqa
 ```
 
-## Repo contents to publish / 发布内容
+Then use `dist/collabqa.zip` (skill), `dist/collabqa-team.zip` (WorkBuddy expert
+team), or `agent/AGENTS.md` (tool-agnostic agent config).
+
+## Repo contents / 仓库内容
 
 - `skill/` — CollabQA skill v1.2.0 (MIT)
 - `agent/AGENTS.md` — tool-agnostic agent config
 - `expert/` — WorkBuddy Team expert package (1 CO + 8 roles, avatars, skill)
 - `dist/` — `collabqa.zip`, `collabqa-team.zip`
-- `docs/` — quick start, publish guide, cover image
+- `docs/` — quick start, cover image
 - `README.md`, `CONTRIBUTING.md`, `LICENSE`, `.gitignore`
 
-## Note / 说明
+## Security note / 安全说明
 
-The `evidence/` directory is git-ignored — real test evidence (which may contain
-sensitive data) is never published. Only the methodology and templates ship.
+The Personal Access Token used for the initial push was never written to any
+file or to the git remote config — `git remote -v` shows only the clean HTTPS
+URL. The owner may revoke that PAT at GitHub → Settings → Developer settings →
+Personal access tokens → Tokens (classic) → Delete.
+
+发布所用的个人访问令牌未写入任何文件，也未写入 git remote 配置，`git remote -v`
+只保留干净的 HTTPS 地址。可在 GitHub 设置页删除该令牌。
+
+`evidence/` is git-ignored — real test evidence (which may contain sensitive
+data) is never published. Only methodology and templates ship.
