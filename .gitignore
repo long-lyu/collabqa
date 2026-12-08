@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Browser automation evidence / local runs
+evidence/
+generated-images/
+*.log
+
+# Local secrets & env
+*.env
+local.env
+*.key
+*.pem
+id_rsa*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,22 @@
+{
+  "_comment": "Replaceable role-to-name mapping. Override names per team; keep role codes stable so templates remain portable.",
+  "_comment_zh": "可替换的角色人名映射。按团队覆盖人名；保持角色代号稳定，以便模板通用。",
+  "version": "1.2.0",
+  "roles": [
+    {"code": "UI", "name_en": "UI Engineer", "name_zh": "UI 工程师", "default_name": "小吕 (Lyu)", "scope": "visual, layout, responsive, screenshots"},
+    {"code": "FE", "name_en": "Frontend Engineer", "name_zh": "前端工程师", "default_name": "", "scope": "page behavior, validation, state, API wiring"},
+    {"code": "QA", "name_en": "Test Engineer", "name_zh": "测试工程师", "default_name": "小赵 (Zhao)", "scope": "scenarios, execution, reproducibility, issue discovery"},
+    {"code": "BE", "name_en": "Backend Engineer", "name_zh": "后端工程师", "default_name": "小王 (Wang)", "scope": "API, business rules, validation, fixes"},
+    {"code": "SA", "name_en": "Server/Infrastructure Architect", "name_zh": "服务器架构工程师", "default_name": "小刘 (Liu)", "scope": "system state, SSH checks, resource limits, side-effect safety"},
+    {"code": "PM", "name_en": "Product Manager", "name_zh": "产品经理", "default_name": "小缪 (Miao)", "scope": "business intent, rule correctness, scope, priority"},
+    {"code": "AC", "name_en": "Acceptance Engineer", "name_zh": "验收工程师", "default_name": "小张 (Zhang)", "scope": "criteria, final pass/fail, sign-off, report"},
+    {"code": "DBA", "name_en": "Database Administrator", "name_zh": "数据库管理工程师", "default_name": "小孙 (Sun)", "scope": "schema, rows, migrations, query verification"},
+    {"code": "CO", "name_en": "Coordinator / Facilitator", "name_zh": "流程主持人（协调员）", "default_name": "", "scope": "pass information, decompose tasks, dispatch subtasks, chase progress, escalate blockers; no pass/fail judgment"}
+  ],
+  "extensible_role_codes": ["SEC", "OPS", "DATA", "UX", "DOC"],
+  "team_conventions": {
+    "min_roles": 2,
+    "must_include": ["AC", "CO"],
+    "prefer_ac_independent_of_implementer": true
+  }
+}

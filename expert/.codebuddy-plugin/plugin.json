@@ -1,0 +1,143 @@
+{
+  "name": "collabqa-team",
+  "version": "1.0.0",
+  "description": "Multi-role collaborative acceptance testing team with browser automation, message-driven verification and auditable evidence.",
+  "author": {
+    "name": "CollabQA contributors",
+    "email": "collabqa-contributors@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["acceptance-testing", "collaboration", "browser-automation", "qa", "multi-agent"],
+  "agents": [
+    "./agents/collabqa-team-team-lead.md",
+    "./agents/qa-test-engineer.md",
+    "./agents/fe-frontend-engineer.md",
+    "./agents/be-backend-engineer.md",
+    "./agents/dba-data-admin.md",
+    "./agents/sa-server-architect.md",
+    "./agents/pm-product-manager.md",
+    "./agents/ac-acceptance-engineer.md",
+    "./agents/ui-ux-engineer.md"
+  ],
+  "skills": ["./skills/collabqa"],
+
+  "expertType": "team",
+  "agentName": "collabqa-team-team-lead",
+  "teamInfo": {
+    "leadAgent": "collabqa-team-team-lead",
+    "memberAgents": [
+      "qa-test-engineer",
+      "fe-frontend-engineer",
+      "be-backend-engineer",
+      "dba-data-admin",
+      "sa-server-architect",
+      "pm-product-manager",
+      "ac-acceptance-engineer",
+      "ui-ux-engineer"
+    ]
+  },
+
+  "displayName": {
+    "en": "CollabQA Acceptance Team",
+    "zh": "CollabQA 协作验收团"
+  },
+  "profession": {
+    "en": "CollabQA Acceptance Team",
+    "zh": "CollabQA 协作验收团"
+  },
+  "displayDescription": {
+    "en": "A multi-role acceptance team: a coordinator drives task breakdown and follow-up, while QA, frontend, backend, DBA, server, product and acceptance roles verify real browser actions step by step with auditable evidence.",
+    "zh": "多角色协作验收专家团：主持人统筹督办，各角色浏览器真实操作后分工核验、逐条判定迭代，全程留证可审计。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "10-ProjectQuality",
+  "defaultInitPrompt": {
+    "zh": "按 CollabQA 流程验收我的新功能：先定方案与验收标准，再用浏览器逐步操作，让各角色分工核验并逐条判定。",
+    "en": "Run CollabQA acceptance for my new feature: define the plan and criteria first, then drive the browser step by step with role-based verification."
+  },
+  "plugin": "collabqa-team",
+  "tags": [
+    { "en": "Collaborative QA", "zh": "协作验收" },
+    { "en": "Browser Testing", "zh": "浏览器测试" },
+    { "en": "Multi-role Review", "zh": "多角色核验" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Run CollabQA acceptance for my new feature: define the plan and criteria first, then drive the browser step by step with role-based verification.",
+      "zh": "按 CollabQA 流程验收我的新功能：先定方案与验收标准，再用浏览器逐步操作，让各角色分工核验并逐条判定。"
+    },
+    {
+      "en": "When a test point fails, have the verification role file a defect to notify the responsible role to fix it, then re-run the verification round.",
+      "zh": "测试点失败时，让验证角色发缺陷单通知对应责任角色修复，再重跑核验轮次。"
+    },
+    {
+      "en": "Verify that the frontend really captures user interactions — do not rely on API GET alone.",
+      "zh": "帮我复核前端是否真的捕捉到了用户点击和输入，不要只用接口 GET 代替浏览器操作。"
+    }
+  ],
+  "members": [
+    {
+      "id": "collabqa-team-team-lead",
+      "displayName": { "en": "Qi", "zh": "齐贯通" },
+      "profession": { "en": "Acceptance Process Director", "zh": "验收流程总控官" },
+      "avatar": "avatars/collabqa-team-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "qa-test-engineer",
+      "displayName": { "en": "Yan", "zh": "严过关" },
+      "profession": { "en": "Test Engineer", "zh": "测试工程师" },
+      "avatar": "avatars/qa-test-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "fe-frontend-engineer",
+      "displayName": { "en": "Yan", "zh": "颜可见" },
+      "profession": { "en": "Frontend Engineer", "zh": "前端工程师" },
+      "avatar": "avatars/fe-frontend-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "be-backend-engineer",
+      "displayName": { "en": "Lu", "zh": "陆承端" },
+      "profession": { "en": "Backend Engineer", "zh": "后端工程师" },
+      "avatar": "avatars/be-backend-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "dba-data-admin",
+      "displayName": { "en": "Cha", "zh": "查明信" },
+      "profession": { "en": "Database Administrator", "zh": "数据库管理工程师" },
+      "avatar": "avatars/dba-data-admin.png",
+      "role": "member"
+    },
+    {
+      "id": "sa-server-architect",
+      "displayName": { "en": "Gu", "zh": "顾运维" },
+      "profession": { "en": "Server Architect", "zh": "服务器架构工程师" },
+      "avatar": "avatars/sa-server-architect.png",
+      "role": "member"
+    },
+    {
+      "id": "pm-product-manager",
+      "displayName": { "en": "Xu", "zh": "许清楚" },
+      "profession": { "en": "Product Manager", "zh": "产品经理" },
+      "avatar": "avatars/pm-product-manager.png",
+      "role": "member"
+    },
+    {
+      "id": "ac-acceptance-engineer",
+      "displayName": { "en": "Bi", "zh": "毕定音" },
+      "profession": { "en": "Acceptance Engineer", "zh": "验收工程师" },
+      "avatar": "avatars/ac-acceptance-engineer.png",
+      "role": "member"
+    },
+    {
+      "id": "ui-ux-engineer",
+      "displayName": { "en": "Fang", "zh": "方悦目" },
+      "profession": { "en": "UI Engineer", "zh": "UI 工程师" },
+      "avatar": "avatars/ui-ux-engineer.png",
+      "role": "member"
+    }
+  ]
+}
